@@ -1,0 +1,69 @@
+{
+  "common": {
+    "loading": "Cargando...",
+    "submit": "Enviar",
+    "cancel": "Cancelar",
+    "save": "Guardar",
+    "delete": "Eliminar",
+    "edit": "Editar",
+    "close": "Cerrar",
+    "confirm": "Confirmar",
+    "success": "Éxito",
+    "error": "Error",
+    "warning": "Advertencia",
+    "info": "Información"
+  },
+  "currency": {
+    "exchange": "Cambio de Moneda",
+    "from": "De",
+    "to": "A",
+    "amount": "Cantidad",
+    "result": "Resultado",
+    "switch": "Intercambiar Monedas",
+    "switchSuccess": "¡Monedas intercambiadas exitosamente!",
+    "enterAmount": "Ingrese la cantidad",
+    "selectCurrency": "Seleccione moneda",
+    "exchangeRate": "Tipo de Cambio",
+    "calculating": "Calculando...",
+    "processing": "Procesando...",
+    "completed": "¡Cambio completado!"
+  },
+  "theme": {
+    "light": "Claro",
+    "dark": "Oscuro",
+    "system": "Sistema",
+    "toggle": "Cambiar tema"
+  },
+  "validation": {
+    "required": "Este campo es obligatorio",
+    "invalidAmount": "Por favor ingrese una cantidad válida",
+    "positiveAmount": "La cantidad debe ser mayor que 0",
+    "selectCurrency": "Por favor seleccione una moneda",
+    "differentCurrencies": "Las monedas de origen y destino deben ser diferentes"
+  },
+  "navigation": {
+    "title": "React Boilerplate",
+    "overview": "Resumen",
+    "formExample": "Ejemplo de Formulario",
+    "currencyExchange": "Cambio de Moneda",
+    "home": "Inicio",
+    "exchange": "Cambio",
+    "rates": "Tasas",
+    "history": "Historial",
+    "settings": "Configuración"
+  },
+  "pages": {
+    "formExample": {
+      "title": "Ejemplo de Formulario",
+      "description": "Demostrando React Hook Form con validación Zod y componentes shadcn/ui"
+    },
+    "currencyExchange": {
+      "title": "Cambio de Moneda",
+      "description": "Convierte monedas con tasas en tiempo real, cambio de tema y soporte multiidioma"
+    }
+  },
+  "alerts": {
+    "exchangeSuccess": "¡Cambio de moneda completado exitosamente!",
+    "switchSuccess": "¡Monedas intercambiadas exitosamente!"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "submit": "Submit",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "close": "Close",
+    "confirm": "Confirm",
+    "success": "Success",
+    "error": "Error",
+    "warning": "Warning",
+    "info": "Information"
+  },
+  "currency": {
+    "exchange": "Currency Exchange",
+    "from": "From",
+    "to": "To",
+    "amount": "Amount",
+    "result": "Result",
+    "switch": "Switch Currencies",
+    "switchSuccess": "Currencies switched successfully!",
+    "enterAmount": "Enter amount",
+    "selectCurrency": "Select currency",
+    "exchangeRate": "Exchange Rate",
+    "calculating": "Calculating...",
+    "processing": "Processing...",
+    "completed": "Exchange completed!"
+  },
+  "theme": {
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System",
+    "toggle": "Toggle theme"
+  },
+  "validation": {
+    "required": "This field is required",
+    "invalidAmount": "Please enter a valid amount",
+    "positiveAmount": "Amount must be greater than 0",
+    "selectCurrency": "Please select a currency",
+    "differentCurrencies": "Source and target currencies must be different"
+  },
+  "navigation": {
+    "title": "React Boilerplate",
+    "overview": "Overview",
+    "formExample": "Form Example",
+    "currencyExchange": "Currency Exchange",
+    "home": "Home",
+    "exchange": "Exchange",
+    "rates": "Rates",
+    "history": "History",
+    "settings": "Settings"
+  },
+  "pages": {
+    "formExample": {
+      "title": "Form Example",
+      "description": "Demonstrating React Hook Form with Zod validation and shadcn/ui components"
+    },
+    "currencyExchange": {
+      "title": "Currency Exchange",
+      "description": "Convert currencies with real-time rates, theme switching, and multi-language support"
+    }
+  },
+  "alerts": {
+    "exchangeSuccess": "Currency exchange completed successfully!",
+    "switchSuccess": "Currencies switched successfully!"
+  }
+}
